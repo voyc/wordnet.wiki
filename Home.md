@@ -43,6 +43,8 @@ Adverbs generally point to the adjectives from which they are derived.
 
 [[wordnet sense]]
 
+[[adjective clusters]]
+
 ## notes
 
 nouns have tops
